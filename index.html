@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Jathusagini Jeevatharan, Software Engineer."
+    />
+    <title>Jathusagini Jeevatharan | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#hero" aria-label="Jathusagini Jeevatharan home">
+        <span>JJ</span>
+        <strong>Jathusagini</strong>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle light and dark mode">
+        <span>☾</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="scene hero" id="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Software Engineer</p>
+          <h1>Jathusagini Jeevatharan</h1>
+          <p class="bio-line">
+            <span>BA (Hons) in Software Engineering at SLIIT Northern Uni</span>
+            <span>BA (Hons) Translation Studies Student at the University of Jaffna</span>
+          </p>
+          <p class="hero-line">
+            Creating impactful, user-focused digital solutions through software
+            development, web technologies, and continuous learning.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#projects">View Projects</a>
+            <a
+              class="secondary-action"
+              id="downloadResume"
+              href="assets/Jathusagini-Jeevatharan-Resume.pdf"
+              download="Jathusagini-Jeevatharan-Resume.pdf"
+            >
+              Download Resume
+            </a>
+          </div>
+        </div>
+
+        <div class="hologram reveal" aria-label="Holographic profile">
+          <div class="holo-ring ring-one"></div>
+          <div class="holo-ring ring-two"></div>
+          <div class="avatar-core">
+            <div class="avatar-face">
+              <img src="assets/profile-picture.jpeg" alt="Jathusagini Jeevatharan profile picture" />
+            </div>
+            <div class="scanline"></div>
+          </div>
+          <div class="holo-status">
+            <span></span>
+            Available for software engineering roles
+          </div>
+        </div>
+      </section>
+
+      <section class="scene about" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Software engineer with a multidisciplinary foundation.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="glass-panel reveal">
+            <h3>Profile</h3>
+            <p>
+              I am <strong>Jathusagini Jeevatharan</strong>, a passionate
+              Software Engineering undergraduate at
+              <strong>SLIIT Northern University</strong> and a
+              <strong>BA (Hons) Translation Studies</strong> student at the
+              <strong>University of Jaffna</strong>. With a strong foundation in
+              software development, web technologies, and problem-solving, I
+              enjoy building modern digital solutions that combine creativity
+              and functionality. My multidisciplinary academic background helps
+              me approach challenges with both technical expertise and strong
+              communication skills. I am continuously learning, exploring new
+              technologies, and working towards becoming a skilled software
+              engineer who creates impactful and user-focused solutions.
+            </p>
+          </article>
+          <article class="profile-summary reveal">
+            <h3>Professional Focus</h3>
+            <div class="summary-list">
+              <span>Full-Stack Development</span>
+              <span>Web Technologies</span>
+              <span>AI-Powered Solutions</span>
+              <span>Technical Communication</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene projects" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work and practical software solutions.</h2>
+        </div>
+        <div class="project-grid">
+          <a
+            class="project-card reveal"
+            href="https://www.linkedin.com/posts/jathusaginijeevatharan04_govconnect-reactnative-expo-activity-7464177548722274305-f-6z"
+            target="_blank"
+            rel="noreferrer"
+            data-project="GovConnect Mobile App"
+          >
+            <span>01</span>
+            <h3>GovConnect Mobile App</h3>
+            <p>Civic engagement platform connecting citizens with local authorities. Features real-time admin alert popups, complaint submission, tracking, and location mapping using GS/GN divisions.</p>
+            <div class="tech-tags">
+              <span>React Native</span>
+              <span>Expo</span>
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+            </div>
+          </a>
+          <a
+            class="project-card reveal"
+            href="https://www.linkedin.com/posts/jathusaginijeevatharan04_artificialintelligence-deeplearning-efficientnet-activity-7389146997720584192-0lNd"
+            target="_blank"
+            rel="noreferrer"
+            data-project="AI Veterinary Diagnostic Tool"
+          >
+            <span>02</span>
+            <h3>AI Veterinary Diagnostic Tool</h3>
+            <p>AI-powered diagnostic tool to detect animal skin infections using deep learning algorithms for high-accuracy image recognition.</p>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>TensorFlow</span>
+              <span>Keras</span>
+              <span>EfficientNet</span>
+            </div>
+          </a>
+          <a
+            class="project-card reveal"
+            href="https://github.com/jathu3461-eng/webdeveloping-projects"
+            target="_blank"
+            rel="noreferrer"
+            data-project="E-Commerce Website"
+          >
+            <span>03</span>
+            <h3>E-Commerce Website</h3>
+            <p>Responsive e-commerce application with product browsing, shopping cart management, and seamless mock checkout flow.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Node.js</span>
+              <span>MySQL</span>
+            </div>
+          </a>
+          <a
+            class="project-card reveal"
+            href="https://www.linkedin.com/feed/update/urn:li:activity:7400770441818202112/"
+            target="_blank"
+            rel="noreferrer"
+            data-project="Student Management System"
+          >
+            <span>04</span>
+            <h3>Student Management System</h3>
+            <p>Web-based enterprise system designed to manage student records, course enrollments, and academic details.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>PHP</span>
+              <span>Node.js</span>
+              <span>MySQL</span>
+            </div>
+          </a>
+          <a
+            class="project-card reveal"
+            href="https://www.linkedin.com/posts/jathusaginijeevatharan04_sparkmovie-java-javawebapp-activity-7328299355730309120-CEP0"
+            target="_blank"
+            rel="noreferrer"
+            data-project="Movie Ticket Booking System"
+          >
+            <span>05</span>
+            <h3>Movie Ticket Booking System</h3>
+            <p>Online ticket booking platform featuring dynamic theater seat selection, showtimes scheduling, and reservation systems.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Java Web</span>
+              <span>MySQL</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="scene skills" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Technical strengths for building reliable applications.</h2>
+        </div>
+        <div class="skill-grid reveal" aria-label="Skills">
+          <article class="skill-card">
+            <span>01</span>
+            <h3>Problem Solving</h3>
+            <p>Breaking complex requirements into clear, buildable software solutions.</p>
+          </article>
+          <article class="skill-card">
+            <span>02</span>
+            <h3>API Integration</h3>
+            <p>Connecting interfaces, services, and data flows into reliable application features.</p>
+          </article>
+          <article class="skill-card">
+            <span>03</span>
+            <h3>Full-Stack Development</h3>
+            <p>Building responsive frontends and practical backend/database workflows.</p>
+          </article>
+          <article class="skill-card">
+            <span>04</span>
+            <h3>Code Review</h3>
+            <p>Improving readability, maintainability, and quality through careful review.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene timeline-section" id="education">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education & Experience</p>
+          <h2>Academic background and professional experience.</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <span>2024 - 2028</span>
+            <h3>BSc Hons in Software Engineering</h3>
+            <p>SLIIT Northern Uni, Jaffna</p>
+            <p>Strong foundation in software development, Java, Python, web technologies, academic projects, and an AI-driven capstone direction.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>2024 - 2028</span>
+            <h3>BA Hons in Translation Studies</h3>
+            <p>University of Jaffna</p>
+            <p>Advanced translation theory, practical translation techniques, cultural understanding, linguistic analysis, and high academic performance.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <span>Nov 2026 - Dec 2026</span>
+            <h3>Intern Translator</h3>
+            <p>Divisional Secretariat Valikamam South West Sandilipay</p>
+            <p>Translated complex documents with 98% accuracy, improved team communication, reduced translation time by 20% using CAT tools, and collaborated with senior translators.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="scene certificates" id="certificates">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Certificates</p>
+          <h2>Certifications and continuous learning.</h2>
+        </div>
+        <div class="resource-grid">
+          <a class="resource-card reveal" href="https://open.uom.lk/lms/mod/customcert/verify_certificate.php?code=g4PkEDHPsN&qrcode=1" target="_blank" rel="noreferrer">
+            <span>UOM</span>
+            <h3>Web Development</h3>
+            <p>Open Learning Platform certificate.</p>
+          </a>
+          <a class="resource-card reveal" href="https://open.uom.lk/lms/mod/customcert/verify_certificate.php?code=ArGUXJcScR&qrcode=1" target="_blank" rel="noreferrer">
+            <span>UOM</span>
+            <h3>Programming in Python</h3>
+            <p>Open Learning Platform certificate.</p>
+          </a>
+          <a class="resource-card reveal" href="https://www.netacad.com/profile?tab=badges" target="_blank" rel="noreferrer">
+            <span>Cisco</span>
+            <h3>Python Essentials</h3>
+            <p>Cisco Networking Academy badge profile.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="scene articles" id="articles">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Articles</p>
+          <h2>Featured updates and project highlights.</h2>
+        </div>
+        <div class="article-list">
+          <a class="article-row reveal" href="https://www.linkedin.com/posts/jathusaginijeevatharan04_artificialintelligence-deeplearning-efficientnet-activity-7389146997720584192-0lNd" target="_blank" rel="noreferrer">
+            <strong>AI Veterinary Diagnostic Tool</strong>
+            <span>Deep learning, EfficientNet, and real-world animal health support.</span>
+          </a>
+          <a class="article-row reveal" href="https://www.linkedin.com/posts/jathusaginijeevatharan04_sparkmovie-java-javawebapp-activity-7328299355730309120-CEP0" target="_blank" rel="noreferrer">
+            <strong>Movie Ticket Booking System</strong>
+            <span>Booking flows, seat selection, and Java/web application practice.</span>
+          </a>
+          <a class="article-row reveal" href="https://www.linkedin.com/posts/jathusaginijeevatharan04_internshipcompleted-professionalgrowth-governmentsector-share-7427375534797520896-54pE" target="_blank" rel="noreferrer">
+            <strong>Internship Completion</strong>
+            <span>Professional growth through government-sector translation work.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="scene contact" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch for opportunities and collaboration.</h2>
+        </div>
+        <div class="contact-layout">
+          <form class="contact-form reveal" id="contactForm">
+            <label>
+              Name
+              <input required name="name" autocomplete="name" />
+            </label>
+            <label>
+              Email
+              <input required type="email" name="email" autocomplete="email" />
+            </label>
+            <label>
+              Message
+              <textarea required name="message" rows="4"></textarea>
+            </label>
+            <button class="primary-action" type="submit">Send Message</button>
+          </form>
+          <aside class="contact-card reveal">
+            <a href="mailto:jathu3461@gmail.com">jathu3461@gmail.com</a>
+            <p>Mavady Alaya Veethy, Chankanai</p>
+            <a
+              class="resume-link"
+              href="assets/Jathusagini-Jeevatharan-Resume.pdf"
+              download="Jathusagini-Jeevatharan-Resume.pdf"
+            >
+              Download Resume
+            </a>
+            <div class="socials">
+              <a href="https://github.com/jathu3461-eng" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/jathusaginijeevatharan04/" target="_blank" rel="noreferrer">LinkedIn</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Jathusagini Jeevatharan</p>
+    </footer>
+
+    <button class="chat-launcher" id="chatLauncher" type="button" aria-label="Open chat box">
+      Chat Box
+    </button>
+    <section class="chatbot" id="chatbot" aria-label="Chat box" aria-hidden="true">
+      <header>
+        <div>
+          <strong>Chat Box</strong>
+          <span>Portfolio assistant</span>
+        </div>
+        <button id="closeChat" type="button" aria-label="Close chat">x</button>
+      </header>
+      <div class="chat-log" id="chatLog">
+        <p class="bot">Hi, I can answer questions about Jathusagini's projects, skills, resume, and contact details.</p>
+      </div>
+      <form class="chat-input" id="chatForm">
+        <input id="chatInput" placeholder="Ask about projects..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Download Started</div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

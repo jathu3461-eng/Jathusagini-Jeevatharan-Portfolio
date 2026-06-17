@@ -1,0 +1,12 @@
+{
+  "name": "jathusagini-jeevatharan-portfolio",
+  "version": "1.0.0",
+  "description": "Jathusagini Jeevatharan Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}

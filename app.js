@@ -192,7 +192,7 @@ function assistantReply(question) {
   // Education
   if (q.includes("education") || q.includes("degree") || q.includes("study") || q.includes("university") || q.includes("sliit") || q.includes("jaffna")) {
     return "Jathusagini has a unique double-degree academic background:\n" +
-           "1. BSc (Hons) in Software Engineering at SLIIT Northern Uni (2024 - 2028)\n" +
+           "1. BSc (Hons) in Information Technology Specialized in Software Engineering at SLIIT Northern Uni (2024 - 2028)\n" +
            "2. BA (Hons) in Translation Studies at the University of Jaffna (2024 - 2028)";
   }
 
